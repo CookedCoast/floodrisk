@@ -15,4 +15,6 @@ What changed, and what it means for people using or running Flood Risk & Tax Bas
 | Camera, microphone and location are blocked | Nothing: the app doesn't use them | A feature that needs one must change `_headers` |
 | CSV cells that start like a formula (`=`, `+`, `-`, `@`) get a leading `'`. Numbers and a lone `-` are left alone | Rarely, a `'` before a value in an exported file | None |
 
+Pull requests now get a working preview site (`previews` in `wrangler.jsonc`).
+
 **To undo:** revert the merge on GitHub.
