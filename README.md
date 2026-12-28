@@ -23,7 +23,7 @@ The map shades modeled flood extent and depth for the selected scenario and year
 
 ## Flood elevation tiles
 
-The USGS 3DEP image service computes each map view on demand, which takes 15–60 seconds and often times out. The **Build flood elevation tiles** GitHub Action (`.github/workflows/dem.yml`, script `scripts/build-dem.mjs`) downloads the 1 m elevation once, only where flooding is possible (FEMA flood zones plus the coastal reach around VE zones), and saves it as 256 px tiles in `data/dem/<z>/<x>/<y>.png` for zooms 12–15. Each pixel stores elevation in 5 cm steps (`R*256 + G = (metres + 100) * 20`; transparent = no data). The app reads these tiles for towns listed in `data/dem/towns.json` and falls back to the live service for others. SECOG towns are built first.
+The USGS 3DEP image service computes each map view on demand, which takes 15–60 seconds and often times out. The **Build flood elevation tiles** GitHub Action (`.github/workflows/dem.yml`, script `scripts/build-dem.mjs`) downloads the 1 m elevation once, only where flooding is possible (FEMA flood zones plus the coastal reach around VE zones), and saves it as 256 px tiles in `data/dem/<z>/<x>/<y>.png` for zooms 12–15. Each pixel stores elevation in 5 cm steps (`R*256 + G = (metres + 100) * 20`; transparent = no data). The app reads these tiles for towns listed in `data/dem/towns.json` and falls back to the live service for others. SECOG towns are built first. The job that builds tiles uses outside packages, locked in `scripts/package-lock.json`, and can't write to the repository; a second job commits only the tiles and `towns.json`, once, at the end.
 
 ## SECOG region comparison
 

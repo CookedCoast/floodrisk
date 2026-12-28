@@ -11,12 +11,12 @@
  * Tile encoding: RGBA PNG, value = round((elevation_m + 100) * 20) in R (high byte) and G (low byte),
  * i.e. 5 cm steps from -100 m; alpha 0 = no data.
  *
- * Environment: TOWNS (comma list), FORCE ("true" rebuilds towns already listed), MAX_MINUTES, GIT_COMMIT.
- * Needs: npm install geotiff pngjs
+ * Environment: TOWNS (comma list), FORCE ("true" rebuilds towns already listed), MAX_MINUTES.
+ * Needs: npm ci in scripts/ (versions locked in scripts/package-lock.json)
+ * It only writes files; .github/workflows/dem.yml commits them.
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
-import { execSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fromArrayBuffer } from "geotiff";
@@ -32,7 +32,6 @@ const R = 6378137, O = Math.PI * R, TS = (2 * O) / 2 ** Z;
 const REACH_M = 1500;
 const FORCE = process.env.FORCE === "true";
 const MAX_MS = (Number(process.env.MAX_MINUTES) || 300) * 60000;
-const GIT = process.env.GIT_COMMIT === "true";
 const T0 = Date.now();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
@@ -192,26 +191,6 @@ async function pyramid(tiles15) {
     level = parents;
   }
 }
-/* Commit and push, merging data/dem/towns.json with whatever other runs pushed meanwhile. */
-function commit(msg, index, idxPath) {
-  if (!GIT) return;
-  const sh = (c) => execSync(c, { cwd: ROOT, stdio: "pipe", shell: "/bin/bash" }).toString();
-  for (let attempt = 1; attempt <= 4; attempt++) {
-    try {
-      try { sh("git rebase --abort"); } catch (e) {}
-      sh("git fetch -q origin main");
-      let remote = {};
-      try { remote = JSON.parse(sh("git show origin/main:data/dem/towns.json")).towns || {}; } catch (e) {}
-      index.towns = { ...remote, ...index.towns };
-      execSync(`cat > ${JSON.stringify(idxPath)}`, { input: JSON.stringify(index, null, 1), cwd: ROOT, shell: "/bin/bash" });
-      sh("git add data/dem");
-      try { sh(`git diff --cached --quiet || git commit -q -m ${JSON.stringify(msg)}`); } catch (e) {}
-      sh("git pull -q --rebase -X theirs origin main");
-      sh("git push -q origin HEAD:main");
-      return;
-    } catch (e) { log(`commit/push attempt ${attempt} failed: ${String(e.stderr || e.message).split("\n")[0]}`); execSync("sleep " + 5 * attempt); }
-  }
-}
 async function main() {
   await mkdir(OUT, { recursive: true });
   const idxPath = path.join(OUT, "towns.json");
@@ -243,7 +222,6 @@ async function main() {
         done++;
       }
       log(`${town}: ${zones.length} zones, ${marked.size} tiles (${saved} new, ${blocks.size} blocks, ${failed} failed${failed ? "; will finish on the next run" : ""}) in ${((Date.now() - t) / 1000).toFixed(0)} s`);
-      commit(`Flood elevation tiles: ${town}`, index, idxPath);
     } catch (e) { log(`${town}: FAILED (${e.message}); will retry on the next run`); }
   }
   log(`done: ${done} towns in ${((Date.now() - T0) / 60000).toFixed(1)} min`);
