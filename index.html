@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<script src="vendor/leaflet/leaflet.js"></script>
 <script src="geo.js"></script>
 <script src="model.js"></script>
 <style>
@@ -980,7 +980,8 @@ function buildReport(){
 /* ---------- CSV ---------- */
 function exportCSV(){
   if(!S.results)return;const h=["Parcel_ID","Location","Town","State_Use","Use","Assessed_Total","Building_Appraised","Ground_ft_NAVD88","Buildings","Lowest_Building_Ground_ft","FEMA_Zone","BFE_ft","Scenario","Year","Hazard","Flood_Depth_ft","Tidal_Share_Lost","Flood_Damage_1pct","Added_Annual_Tax_At_Risk","Today_Annual_Tax_At_Risk",...(typeof HZ_CSV_HEAD!=="undefined"?HZ_CSV_HEAD:[])];
-  const q=v=>{const s=String(v??"");return/[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
+  const q=v=>{let s=String(v??"");if(/^[=+\-@\t\r]./.test(s)&&isNaN(s))s="'"+s; // spreadsheets run text that starts like a formula
+    return/[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
   const lines=[h.join(",")];
   for(const x of S.results.rows.slice().sort((a,b)=>b.d-a.d)){const p=x.p;lines.push([p.a.Parcel_ID,p.a.Location,S.townName,p.use,p.useDesc,Math.round(p.assessed),Math.round(p.bldgAppr),p.elev.toFixed(2),p.bldgs?p.bldgs.length:0,p.gnd.toFixed(2),p.zone?p.zone.zone:"",p.zone&&p.zone.bfe!=null?p.zone.bfe:"",SCEN[S.scen],S.year,x.s1.tideShare>0?"Tidal":(x.s1.depth>0?x.s1.src:""),x.s1.depth>0?x.s1.depth.toFixed(2):"",x.s1.tideShare.toFixed(3),Math.round(x.m1.dmg),x.d.toFixed(2),x.m0.tax.toFixed(2),...(typeof hzCSV==="function"?hzCSV(p):[])].map(q).join(","))}
   const blob=new Blob([lines.join("\n")],{type:"text/csv"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);
