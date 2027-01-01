@@ -803,63 +803,83 @@
   },
   "north-haven": {
    "town": "North Haven",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 9160,
-   "points": 9160
+   "points": 9160,
+   "buildings": 19464,
+   "buildingsBuilt": "2027-01-01"
   },
   "north-stonington": {
    "town": "North Stonington",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3104,
-   "points": 3104
+   "points": 3104,
+   "buildings": 6144,
+   "buildingsBuilt": "2027-01-01"
   },
   "norwalk": {
    "town": "Norwalk",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 22101,
-   "points": 22098
+   "points": 22098,
+   "buildings": 34693,
+   "buildingsBuilt": "2027-01-01"
   },
   "norwich": {
    "town": "Norwich",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 14164,
-   "points": 14164
+   "points": 14164,
+   "buildings": 16802,
+   "buildingsBuilt": "2027-01-01"
   },
   "old-lyme": {
    "town": "Old Lyme",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 5747,
-   "points": 5747
+   "points": 5747,
+   "buildings": 9072,
+   "buildingsBuilt": "2027-01-01"
   },
   "old-saybrook": {
    "town": "Old Saybrook",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6712,
-   "points": 6712
+   "points": 6712,
+   "buildings": 9650,
+   "buildingsBuilt": "2027-01-01"
   },
   "orange": {
    "town": "Orange",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6088,
-   "points": 6088
+   "points": 6088,
+   "buildings": 12845,
+   "buildingsBuilt": "2027-01-01"
   },
   "oxford": {
    "town": "Oxford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 5098,
-   "points": 5098
+   "points": 5098,
+   "buildings": 14865,
+   "buildingsBuilt": "2027-01-01"
   },
   "plainfield": {
    "town": "Plainfield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6672,
-   "points": 6671
+   "points": 6671,
+   "buildings": 10809,
+   "buildingsBuilt": "2027-01-01"
   },
   "plainville": {
    "town": "Plainville",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 7674,
-   "points": 7674
+   "points": 7674,
+   "buildings": 10333,
+   "buildingsBuilt": "2027-01-01"
   },
   "plymouth": {
    "town": "Plymouth",
