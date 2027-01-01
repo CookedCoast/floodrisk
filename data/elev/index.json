@@ -1203,63 +1203,83 @@
   },
   "waterbury": {
    "town": "Waterbury",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 28979,
-   "points": 28979
+   "points": 28979,
+   "buildings": 43121,
+   "buildingsBuilt": "2027-01-01"
   },
   "waterford": {
    "town": "Waterford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 9631,
-   "points": 9526
+   "points": 9526,
+   "buildings": 24695,
+   "buildingsBuilt": "2027-01-01"
   },
   "watertown": {
    "town": "Watertown",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 9742,
-   "points": 9740
+   "points": 9740,
+   "buildings": 17393,
+   "buildingsBuilt": "2027-01-01"
   },
   "west-hartford": {
    "town": "West Hartford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 21656,
-   "points": 21656
+   "points": 21656,
+   "buildings": 27538,
+   "buildingsBuilt": "2027-01-01"
   },
   "west-haven": {
    "town": "West Haven",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 16945,
-   "points": 15658
+   "points": 15658,
+   "buildings": 22624,
+   "buildingsBuilt": "2027-01-01"
   },
   "westbrook": {
    "town": "Westbrook",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4570,
-   "points": 4570
+   "points": 4570,
+   "buildings": 9576,
+   "buildingsBuilt": "2027-01-01"
   },
   "weston": {
    "town": "Weston",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4211,
-   "points": 4211
+   "points": 4211,
+   "buildings": 9475,
+   "buildingsBuilt": "2027-01-01"
   },
   "westport": {
    "town": "Westport",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 10543,
-   "points": 10475
+   "points": 10475,
+   "buildings": 15571,
+   "buildingsBuilt": "2027-01-01"
   },
   "wethersfield": {
    "town": "Wethersfield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 10725,
-   "points": 10725
+   "points": 10725,
+   "buildings": 15632,
+   "buildingsBuilt": "2027-01-01"
   },
   "willington": {
    "town": "Willington",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2525,
-   "points": 2449
+   "points": 2449,
+   "buildings": 5423,
+   "buildingsBuilt": "2027-01-01"
   }
  }
 }
