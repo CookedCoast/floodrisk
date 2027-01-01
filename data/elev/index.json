@@ -963,63 +963,83 @@
   },
   "salem": {
    "town": "Salem",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2051,
-   "points": 2051
+   "points": 2051,
+   "buildings": 5205,
+   "buildingsBuilt": "2027-01-01"
   },
   "salisbury": {
    "town": "Salisbury",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2803,
-   "points": 2803
+   "points": 2803,
+   "buildings": 5797,
+   "buildingsBuilt": "2027-01-01"
   },
   "scotland": {
    "town": "Scotland",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 906,
-   "points": 906
+   "points": 906,
+   "buildings": 1965,
+   "buildingsBuilt": "2027-01-01"
   },
   "seymour": {
    "town": "Seymour",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6652,
-   "points": 6182
+   "points": 6182,
+   "buildings": 13880,
+   "buildingsBuilt": "2027-01-01"
   },
   "sharon": {
    "town": "Sharon",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2500,
-   "points": 2492
+   "points": 2492,
+   "buildings": 4030,
+   "buildingsBuilt": "2027-01-01"
   },
   "shelton": {
    "town": "Shelton",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 16402,
-   "points": 16075
+   "points": 16075,
+   "buildings": 34657,
+   "buildingsBuilt": "2027-01-01"
   },
   "sherman": {
    "town": "Sherman",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2669,
-   "points": 2667
+   "points": 2667,
+   "buildings": 5232,
+   "buildingsBuilt": "2027-01-01"
   },
   "simsbury": {
    "town": "Simsbury",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 10610,
-   "points": 10606
+   "points": 10606,
+   "buildings": 12314,
+   "buildingsBuilt": "2027-01-01"
   },
   "somers": {
    "town": "Somers",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3890,
-   "points": 3890
+   "points": 3890,
+   "buildings": 6717,
+   "buildingsBuilt": "2027-01-01"
   },
   "south-windsor": {
    "town": "South Windsor",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 11206,
-   "points": 10942
+   "points": 10942,
+   "buildings": 15819,
+   "buildingsBuilt": "2027-01-01"
   },
   "southbury": {
    "town": "Southbury",
