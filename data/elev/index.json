@@ -643,63 +643,83 @@
   },
   "middlebury": {
    "town": "Middlebury",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3501,
-   "points": 3501
+   "points": 3501,
+   "buildings": 8018,
+   "buildingsBuilt": "2027-01-01"
   },
   "middlefield": {
    "town": "Middlefield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2294,
-   "points": 2294
+   "points": 2294,
+   "buildings": 3937,
+   "buildingsBuilt": "2027-01-01"
   },
   "middletown": {
    "town": "Middletown",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 15907,
-   "points": 15147
+   "points": 15147,
+   "buildings": 28180,
+   "buildingsBuilt": "2027-01-01"
   },
   "milford": {
    "town": "Milford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 23096,
-   "points": 22141
+   "points": 22141,
+   "buildings": 31365,
+   "buildingsBuilt": "2027-01-01"
   },
   "monroe": {
    "town": "Monroe",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 8471,
-   "points": 8268
+   "points": 8268,
+   "buildings": 17477,
+   "buildingsBuilt": "2027-01-01"
   },
   "montville": {
    "town": "Montville",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 7574,
-   "points": 7301
+   "points": 7301,
+   "buildings": 16323,
+   "buildingsBuilt": "2027-01-01"
   },
   "morris": {
    "town": "Morris",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1336,
-   "points": 1336
+   "points": 1336,
+   "buildings": 2957,
+   "buildingsBuilt": "2027-01-01"
   },
   "naugatuck": {
    "town": "Naugatuck",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 11518,
-   "points": 11518
+   "points": 11518,
+   "buildings": 13414,
+   "buildingsBuilt": "2027-01-01"
   },
   "new-britain": {
    "town": "New Britain",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 15732,
-   "points": 15731
+   "points": 15731,
+   "buildings": 22192,
+   "buildingsBuilt": "2027-01-01"
   },
   "new-canaan": {
    "town": "New Canaan",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 7659,
-   "points": 7659
+   "points": 7659,
+   "buildings": 12722,
+   "buildingsBuilt": "2027-01-01"
   },
   "new-fairfield": {
    "town": "New Fairfield",
