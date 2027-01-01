@@ -1280,6 +1280,78 @@
    "points": 2449,
    "buildings": 5423,
    "buildingsBuilt": "2027-01-01"
+  },
+  "wilton": {
+   "town": "Wilton",
+   "built": "2027-01-01",
+   "parcels": 7058,
+   "points": 7058,
+   "buildings": 14503,
+   "buildingsBuilt": "2027-01-01"
+  },
+  "winchester": {
+   "town": "Winchester",
+   "built": "2027-01-01",
+   "parcels": 7372,
+   "points": 7358,
+   "buildings": 7558,
+   "buildingsBuilt": "2027-01-01"
+  },
+  "windham": {
+   "town": "Windham",
+   "built": "2027-01-01",
+   "parcels": 7078,
+   "points": 6344,
+   "buildings": 11935,
+   "buildingsBuilt": "2027-01-01"
+  },
+  "windsor": {
+   "town": "Windsor",
+   "built": "2027-01-01",
+   "parcels": 12187,
+   "points": 12187,
+   "buildings": 25749,
+   "buildingsBuilt": "2027-01-01"
+  },
+  "windsor-locks": {
+   "town": "Windsor Locks",
+   "built": "2027-01-01",
+   "parcels": 5399,
+   "points": 5399,
+   "buildings": 8217,
+   "buildingsBuilt": "2027-01-01"
+  },
+  "wolcott": {
+   "town": "Wolcott",
+   "built": "2027-01-01",
+   "parcels": 6820,
+   "points": 6820,
+   "buildings": 13108,
+   "buildingsBuilt": "2027-01-01"
+  },
+  "woodbridge": {
+   "town": "Woodbridge",
+   "built": "2027-01-01",
+   "parcels": 3793,
+   "points": 3793,
+   "buildings": 11029,
+   "buildingsBuilt": "2027-01-01"
+  },
+  "woodbury": {
+   "town": "Woodbury",
+   "built": "2027-01-01",
+   "parcels": 3866,
+   "points": 3866,
+   "buildings": 7099,
+   "buildingsBuilt": "2027-01-01"
+  },
+  "woodstock": {
+   "town": "Woodstock",
+   "built": "2027-01-01",
+   "parcels": 4984,
+   "points": 4827,
+   "buildings": 7928,
+   "buildingsBuilt": "2027-01-01"
   }
  }
 }
