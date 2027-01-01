@@ -483,63 +483,83 @@
   },
   "haddam": {
    "town": "Haddam",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4421,
-   "points": 4421
+   "points": 4421,
+   "buildings": 8755,
+   "buildingsBuilt": "2027-01-01"
   },
   "hamden": {
    "town": "Hamden",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 16750,
-   "points": 16750
+   "points": 16750,
+   "buildings": 37121,
+   "buildingsBuilt": "2027-01-01"
   },
   "hampton": {
    "town": "Hampton",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1230,
-   "points": 1229
+   "points": 1229,
+   "buildings": 2208,
+   "buildingsBuilt": "2027-01-01"
   },
   "hartford": {
    "town": "Hartford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 28529,
-   "points": 19127
+   "points": 19127,
+   "buildings": 27183,
+   "buildingsBuilt": "2027-01-01"
   },
   "hartland": {
    "town": "Hartland",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1110,
-   "points": 1110
+   "points": 1110,
+   "buildings": 1867,
+   "buildingsBuilt": "2027-01-01"
   },
   "harwinton": {
    "town": "Harwinton",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3369,
-   "points": 3369
+   "points": 3369,
+   "buildings": 6014,
+   "buildingsBuilt": "2027-01-01"
   },
   "hebron": {
    "town": "Hebron",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4462,
-   "points": 4243
+   "points": 4243,
+   "buildings": 9858,
+   "buildingsBuilt": "2027-01-01"
   },
   "kent": {
    "town": "Kent",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2035,
-   "points": 2035
+   "points": 2035,
+   "buildings": 3429,
+   "buildingsBuilt": "2027-01-01"
   },
   "killingly": {
    "town": "Killingly",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 7928,
-   "points": 7661
+   "points": 7661,
+   "buildings": 13633,
+   "buildingsBuilt": "2027-01-01"
   },
   "killingworth": {
    "town": "Killingworth",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3153,
-   "points": 3153
+   "points": 3153,
+   "buildings": 11023,
+   "buildingsBuilt": "2027-01-01"
   },
   "lebanon": {
    "town": "Lebanon",
