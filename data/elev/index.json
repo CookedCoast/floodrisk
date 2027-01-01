@@ -883,63 +883,83 @@
   },
   "plymouth": {
    "town": "Plymouth",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 10534,
-   "points": 5267
+   "points": 5267,
+   "buildings": 8468,
+   "buildingsBuilt": "2027-01-01"
   },
   "pomfret": {
    "town": "Pomfret",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2286,
-   "points": 2285
+   "points": 2285,
+   "buildings": 5415,
+   "buildingsBuilt": "2027-01-01"
   },
   "portland": {
    "town": "Portland",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4732,
-   "points": 4731
+   "points": 4731,
+   "buildings": 8473,
+   "buildingsBuilt": "2027-01-01"
   },
   "preston": {
    "town": "Preston",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2475,
-   "points": 2475
+   "points": 2475,
+   "buildings": 13065,
+   "buildingsBuilt": "2027-01-01"
   },
   "prospect": {
    "town": "Prospect",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4166,
-   "points": 4166
+   "points": 4166,
+   "buildings": 8417,
+   "buildingsBuilt": "2027-01-01"
   },
   "putnam": {
    "town": "Putnam",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3934,
-   "points": 3582
+   "points": 3582,
+   "buildings": 6572,
+   "buildingsBuilt": "2027-01-01"
   },
   "redding": {
    "town": "Redding",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4203,
-   "points": 4193
+   "points": 4193,
+   "buildings": 9024,
+   "buildingsBuilt": "2027-01-01"
   },
   "ridgefield": {
    "town": "Ridgefield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 10676,
-   "points": 9309
+   "points": 9309,
+   "buildings": 14142,
+   "buildingsBuilt": "2027-01-01"
   },
   "rocky-hill": {
    "town": "Rocky Hill",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 7808,
-   "points": 5591
+   "points": 5591,
+   "buildings": 11959,
+   "buildingsBuilt": "2027-01-01"
   },
   "roxbury": {
    "town": "Roxbury",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1538,
-   "points": 1538
+   "points": 1538,
+   "buildings": 2927,
+   "buildingsBuilt": "2027-01-01"
   },
   "salem": {
    "town": "Salem",
