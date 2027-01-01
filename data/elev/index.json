@@ -323,63 +323,83 @@
   },
   "east-hampton": {
    "town": "East Hampton",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6280,
-   "points": 6251
+   "points": 6251,
+   "buildings": 11891,
+   "buildingsBuilt": "2027-01-01"
   },
   "east-hartford": {
    "town": "East Hartford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 16364,
-   "points": 16322
+   "points": 16322,
+   "buildings": 20790,
+   "buildingsBuilt": "2027-01-01"
   },
   "east-haven": {
    "town": "East Haven",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 11316,
-   "points": 10839
+   "points": 10839,
+   "buildings": 30958,
+   "buildingsBuilt": "2027-01-01"
   },
   "east-lyme": {
    "town": "East Lyme",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 9536,
-   "points": 9534
+   "points": 9534,
+   "buildings": 14758,
+   "buildingsBuilt": "2027-01-01"
   },
   "east-windsor": {
    "town": "East Windsor",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4980,
-   "points": 4929
+   "points": 4929,
+   "buildings": 7734,
+   "buildingsBuilt": "2027-01-01"
   },
   "eastford": {
    "town": "Eastford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1259,
-   "points": 1259
+   "points": 1259,
+   "buildings": 3753,
+   "buildingsBuilt": "2027-01-01"
   },
   "easton": {
    "town": "Easton",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3838,
-   "points": 3564
+   "points": 3564,
+   "buildings": 12238,
+   "buildingsBuilt": "2027-01-01"
   },
   "ellington": {
    "town": "Ellington",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6100,
-   "points": 6100
+   "points": 6100,
+   "buildings": 19484,
+   "buildingsBuilt": "2027-01-01"
   },
   "enfield": {
    "town": "Enfield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 16034,
-   "points": 15820
+   "points": 15820,
+   "buildings": 22101,
+   "buildingsBuilt": "2027-01-01"
   },
   "essex": {
    "town": "Essex",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3450,
-   "points": 3450
+   "points": 3450,
+   "buildings": 6116,
+   "buildingsBuilt": "2027-01-01"
   },
   "fairfield": {
    "town": "Fairfield",
