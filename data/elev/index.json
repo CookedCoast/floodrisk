@@ -1123,63 +1123,83 @@
   },
   "thompson": {
    "town": "Thompson",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 5920,
-   "points": 5917
+   "points": 5917,
+   "buildings": 7903,
+   "buildingsBuilt": "2027-01-01"
   },
   "tolland": {
    "town": "Tolland",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6564,
-   "points": 6523
+   "points": 6523,
+   "buildings": 10370,
+   "buildingsBuilt": "2027-01-01"
   },
   "torrington": {
    "town": "Torrington",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 14703,
-   "points": 14670
+   "points": 14670,
+   "buildings": 19925,
+   "buildingsBuilt": "2027-01-01"
   },
   "trumbull": {
    "town": "Trumbull",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 12890,
-   "points": 12431
+   "points": 12431,
+   "buildings": 23778,
+   "buildingsBuilt": "2027-01-01"
   },
   "union": {
    "town": "Union",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 782,
-   "points": 778
+   "points": 778,
+   "buildings": 971,
+   "buildingsBuilt": "2027-01-01"
   },
   "vernon": {
    "town": "Vernon",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 10130,
-   "points": 10129
+   "points": 10129,
+   "buildings": 14541,
+   "buildingsBuilt": "2027-01-01"
   },
   "voluntown": {
    "town": "Voluntown",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1599,
-   "points": 1505
+   "points": 1505,
+   "buildings": 2961,
+   "buildingsBuilt": "2027-01-01"
   },
   "wallingford": {
    "town": "Wallingford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 16773,
-   "points": 16767
+   "points": 16767,
+   "buildings": 28636,
+   "buildingsBuilt": "2027-01-01"
   },
   "warren": {
    "town": "Warren",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1125,
-   "points": 1125
+   "points": 1125,
+   "buildings": 1839,
+   "buildingsBuilt": "2027-01-01"
   },
   "washington": {
    "town": "Washington",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2632,
-   "points": 2632
+   "points": 2632,
+   "buildings": 5673,
+   "buildingsBuilt": "2027-01-01"
   },
   "waterbury": {
    "town": "Waterbury",
