@@ -723,63 +723,83 @@
   },
   "new-fairfield": {
    "town": "New Fairfield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6579,
-   "points": 6579
+   "points": 6579,
+   "buildings": 11546,
+   "buildingsBuilt": "2027-01-01"
   },
   "new-hartford": {
    "town": "New Hartford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3497,
-   "points": 3497
+   "points": 3497,
+   "buildings": 6835,
+   "buildingsBuilt": "2027-01-01"
   },
   "new-haven": {
    "town": "New Haven",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 27194,
-   "points": 23056
+   "points": 23556,
+   "buildings": 57757,
+   "buildingsBuilt": "2027-01-01"
   },
   "new-london": {
    "town": "New London",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 7321,
-   "points": 7321
+   "points": 7321,
+   "buildings": 9776,
+   "buildingsBuilt": "2027-01-01"
   },
   "new-milford": {
    "town": "New Milford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 13707,
-   "points": 13707
+   "points": 13707,
+   "buildings": 20813,
+   "buildingsBuilt": "2027-01-01"
   },
   "newington": {
    "town": "Newington",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 12528,
-   "points": 12527
+   "points": 12527,
+   "buildings": 16379,
+   "buildingsBuilt": "2027-01-01"
   },
   "newtown": {
    "town": "Newtown",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 11211,
-   "points": 11210
+   "points": 11210,
+   "buildings": 27744,
+   "buildingsBuilt": "2027-01-01"
   },
   "norfolk": {
    "town": "Norfolk",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1256,
-   "points": 1256
+   "points": 1256,
+   "buildings": 2568,
+   "buildingsBuilt": "2027-01-01"
   },
   "north-branford": {
    "town": "North Branford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 5792,
-   "points": 5790
+   "points": 5790,
+   "buildings": 12471,
+   "buildingsBuilt": "2027-01-01"
   },
   "north-canaan": {
    "town": "North Canaan",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1723,
-   "points": 1723
+   "points": 1723,
+   "buildings": 2796,
+   "buildingsBuilt": "2027-01-01"
   },
   "north-haven": {
    "town": "North Haven",
