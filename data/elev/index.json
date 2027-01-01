@@ -83,63 +83,83 @@
   },
   "bloomfield": {
    "town": "Bloomfield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 8486,
-   "points": 8467
+   "points": 8467,
+   "buildings": 14027,
+   "buildingsBuilt": "2027-01-01"
   },
   "bolton": {
    "town": "Bolton",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2358,
-   "points": 2358
+   "points": 2358,
+   "buildings": 4168,
+   "buildingsBuilt": "2027-01-01"
   },
   "bozrah": {
    "town": "Bozrah",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1391,
-   "points": 1391
+   "points": 1391,
+   "buildings": 4013,
+   "buildingsBuilt": "2027-01-01"
   },
   "branford": {
    "town": "Branford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 13575,
-   "points": 12786
+   "points": 12786,
+   "buildings": 17962,
+   "buildingsBuilt": "2027-01-01"
   },
   "bridgeport": {
    "town": "Bridgeport",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 34365,
-   "points": 29032
+   "points": 29032,
+   "buildings": 44056,
+   "buildingsBuilt": "2027-01-01"
   },
   "bridgewater": {
    "town": "Bridgewater",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1167,
-   "points": 1167
+   "points": 1167,
+   "buildings": 4674,
+   "buildingsBuilt": "2027-01-01"
   },
   "bristol": {
    "town": "Bristol",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 22072,
-   "points": 21780
+   "points": 21780,
+   "buildings": 28641,
+   "buildingsBuilt": "2027-01-01"
   },
   "brookfield": {
    "town": "Brookfield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 7630,
-   "points": 7515
+   "points": 7515,
+   "buildings": 12509,
+   "buildingsBuilt": "2027-01-01"
   },
   "brooklyn": {
    "town": "Brooklyn",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3736,
-   "points": 3736
+   "points": 3736,
+   "buildings": 7446,
+   "buildingsBuilt": "2027-01-01"
   },
   "burlington": {
    "town": "Burlington",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4045,
-   "points": 4045
+   "points": 4045,
+   "buildings": 9283,
+   "buildingsBuilt": "2027-01-01"
   },
   "canaan": {
    "town": "Canaan",
