@@ -563,63 +563,83 @@
   },
   "lebanon": {
    "town": "Lebanon",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3909,
-   "points": 3909
+   "points": 3909,
+   "buildings": 17055,
+   "buildingsBuilt": "2027-01-01"
   },
   "ledyard": {
    "town": "Ledyard",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6855,
-   "points": 6324
+   "points": 6324,
+   "buildings": 10067,
+   "buildingsBuilt": "2027-01-01"
   },
   "lisbon": {
    "town": "Lisbon",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1926,
-   "points": 1926
+   "points": 1926,
+   "buildings": 4921,
+   "buildingsBuilt": "2027-01-01"
   },
   "litchfield": {
    "town": "Litchfield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4585,
-   "points": 4576
+   "points": 4576,
+   "buildings": 14518,
+   "buildingsBuilt": "2027-01-01"
   },
   "lyme": {
    "town": "Lyme",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1738,
-   "points": 1738
+   "points": 1738,
+   "buildings": 6986,
+   "buildingsBuilt": "2027-01-01"
   },
   "madison": {
    "town": "Madison",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 8598,
-   "points": 8598
+   "points": 8598,
+   "buildings": 21668,
+   "buildingsBuilt": "2027-01-01"
   },
   "manchester": {
    "town": "Manchester",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 18865,
-   "points": 18865
+   "points": 18865,
+   "buildings": 26593,
+   "buildingsBuilt": "2027-01-01"
   },
   "mansfield": {
    "town": "Mansfield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 5234,
-   "points": 5234
+   "points": 5234,
+   "buildings": 10580,
+   "buildingsBuilt": "2027-01-01"
   },
   "marlborough": {
    "town": "Marlborough",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2730,
-   "points": 2730
+   "points": 2730,
+   "buildings": 6218,
+   "buildingsBuilt": "2027-01-01"
   },
   "meriden": {
    "town": "Meriden",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 19657,
-   "points": 19140
+   "points": 19140,
+   "buildings": 24579,
+   "buildingsBuilt": "2027-01-01"
   },
   "middlebury": {
    "town": "Middlebury",
