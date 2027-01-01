@@ -243,63 +243,83 @@
   },
   "cornwall": {
    "town": "Cornwall",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1394,
-   "points": 1394
+   "points": 1394,
+   "buildings": 3234,
+   "buildingsBuilt": "2027-01-01"
   },
   "coventry": {
    "town": "Coventry",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6831,
-   "points": 6831
+   "points": 6831,
+   "buildings": 14670,
+   "buildingsBuilt": "2027-01-01"
   },
   "cromwell": {
    "town": "Cromwell",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6138,
-   "points": 6138
+   "points": 6138,
+   "buildings": 11271,
+   "buildingsBuilt": "2027-01-01"
   },
   "danbury": {
    "town": "Danbury",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 24675,
-   "points": 24675
+   "points": 24675,
+   "buildings": 34019,
+   "buildingsBuilt": "2027-01-01"
   },
   "darien": {
    "town": "Darien",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 7602,
-   "points": 7199
+   "points": 7199,
+   "buildings": 14498,
+   "buildingsBuilt": "2027-01-01"
   },
   "deep-river": {
    "town": "Deep_river",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2219,
-   "points": 2219
+   "points": 2219,
+   "buildings": 8496,
+   "buildingsBuilt": "2027-01-01"
   },
   "derby": {
    "town": "Derby",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 4491,
-   "points": 4480
+   "points": 4480,
+   "buildings": 14949,
+   "buildingsBuilt": "2027-01-01"
   },
   "durham": {
    "town": "Durham",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3180,
-   "points": 3180
+   "points": 3180,
+   "buildings": 5521,
+   "buildingsBuilt": "2027-01-01"
   },
   "east-granby": {
    "town": "East Granby",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2130,
-   "points": 2130
+   "points": 2130,
+   "buildings": 5898,
+   "buildingsBuilt": "2027-01-01"
   },
   "east-haddam": {
    "town": "East Haddam",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 5902,
-   "points": 5736
+   "points": 5736,
+   "buildings": 10429,
+   "buildingsBuilt": "2027-01-01"
   },
   "east-hampton": {
    "town": "East Hampton",
