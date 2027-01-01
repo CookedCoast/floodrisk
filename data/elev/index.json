@@ -403,63 +403,83 @@
   },
   "fairfield": {
    "town": "Fairfield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 21756,
-   "points": 21743
+   "points": 21743,
+   "buildings": 39503,
+   "buildingsBuilt": "2027-01-01"
   },
   "farmington": {
    "town": "Farmington",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 11231,
-   "points": 9775
+   "points": 9775,
+   "buildings": 23806,
+   "buildingsBuilt": "2027-01-01"
   },
   "franklin": {
    "town": "Franklin",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1112,
-   "points": 1112
+   "points": 1112,
+   "buildings": 3109,
+   "buildingsBuilt": "2027-01-01"
   },
   "glastonbury": {
    "town": "Glastonbury",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 15356,
-   "points": 14946
+   "points": 14946,
+   "buildings": 26825,
+   "buildingsBuilt": "2027-01-01"
   },
   "goshen": {
    "town": "Goshen",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2314,
-   "points": 2312
+   "points": 2312,
+   "buildings": 4247,
+   "buildingsBuilt": "2027-01-01"
   },
   "granby": {
    "town": "Granby",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 5191,
-   "points": 5189
+   "points": 5189,
+   "buildings": 7636,
+   "buildingsBuilt": "2027-01-01"
   },
   "greenwhich": {
    "town": "Greenwhich",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 19363,
-   "points": 19363
+   "points": 19363,
+   "buildings": 32875,
+   "buildingsBuilt": "2027-01-01"
   },
   "griswold": {
    "town": "Griswold",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 5194,
-   "points": 5193
+   "points": 5193,
+   "buildings": 9148,
+   "buildingsBuilt": "2027-01-01"
   },
   "groton": {
    "town": "Groton",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 13113,
-   "points": 13065
+   "points": 13065,
+   "buildings": 18045,
+   "buildingsBuilt": "2027-01-01"
   },
   "guilford": {
    "town": "Guilford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 10957,
-   "points": 10657
+   "points": 10657,
+   "buildings": 17338,
+   "buildingsBuilt": "2027-01-01"
   },
   "haddam": {
    "town": "Haddam",
