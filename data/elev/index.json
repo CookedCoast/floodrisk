@@ -163,63 +163,83 @@
   },
   "canaan": {
    "town": "Canaan",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 919,
-   "points": 500
+   "points": 919,
+   "buildings": 1430,
+   "buildingsBuilt": "2027-01-01"
   },
   "canterbury": {
    "town": "Canterbury",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2700,
-   "points": 2200
+   "points": 2700,
+   "buildings": 8643,
+   "buildingsBuilt": "2027-01-01"
   },
   "canton": {
    "town": "Canton",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3965,
-   "points": 3965
+   "points": 3965,
+   "buildings": 6558,
+   "buildingsBuilt": "2027-01-01"
   },
   "chaplin": {
    "town": "Chaplin",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1254,
-   "points": 1253
+   "points": 1253,
+   "buildings": 2274,
+   "buildingsBuilt": "2027-01-01"
   },
   "cheshire": {
    "town": "Cheshire",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 11009,
-   "points": 10629
+   "points": 10629,
+   "buildings": 19814,
+   "buildingsBuilt": "2027-01-01"
   },
   "chester": {
    "town": "Chester",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1980,
-   "points": 1821
+   "points": 1821,
+   "buildings": 4264,
+   "buildingsBuilt": "2027-01-01"
   },
   "clinton": {
    "town": "Clinton",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 7031,
-   "points": 7031
+   "points": 7031,
+   "buildings": 11709,
+   "buildingsBuilt": "2027-01-01"
   },
   "colchester": {
    "town": "Colchester",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6630,
-   "points": 6628
+   "points": 6628,
+   "buildings": 12987,
+   "buildingsBuilt": "2027-01-01"
   },
   "colebrook": {
    "town": "Colebrook",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 973,
-   "points": 973
+   "points": 973,
+   "buildings": 2001,
+   "buildingsBuilt": "2027-01-01"
   },
   "columbia": {
    "town": "Columbia",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 2641,
-   "points": 2641
+   "points": 2641,
+   "buildings": 6140,
+   "buildingsBuilt": "2027-01-01"
   },
   "cornwall": {
    "town": "Cornwall",
