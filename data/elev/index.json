@@ -1043,63 +1043,83 @@
   },
   "southbury": {
    "town": "Southbury",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 10190,
-   "points": 8519
+   "points": 8519,
+   "buildings": 13641,
+   "buildingsBuilt": "2027-01-01"
   },
   "southington": {
    "town": "Southington",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 19009,
-   "points": 18218
+   "points": 18218,
+   "buildings": 24127,
+   "buildingsBuilt": "2027-01-01"
   },
   "sprague": {
    "town": "Sprague",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1268,
-   "points": 1268
+   "points": 1268,
+   "buildings": 2926,
+   "buildingsBuilt": "2027-01-01"
   },
   "stafford": {
    "town": "Stafford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 5694,
-   "points": 5371
+   "points": 5371,
+   "buildings": 8675,
+   "buildingsBuilt": "2027-01-01"
   },
   "stamford": {
    "town": "Stamford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 25717,
-   "points": 25717
+   "points": 25717,
+   "buildings": 53256,
+   "buildingsBuilt": "2027-01-01"
   },
   "sterling": {
    "town": "Sterling",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 1816,
-   "points": 1816
+   "points": 1816,
+   "buildings": 3789,
+   "buildingsBuilt": "2027-01-01"
   },
   "stonington": {
    "town": "Stonington",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 10253,
-   "points": 10181
+   "points": 10181,
+   "buildings": 14802,
+   "buildingsBuilt": "2027-01-01"
   },
   "stratford": {
    "town": "Stratford",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 21347,
-   "points": 19664
+   "points": 19664,
+   "buildings": 49339,
+   "buildingsBuilt": "2027-01-01"
   },
   "suffield": {
    "town": "Suffield",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 6420,
-   "points": 6420
+   "points": 6420,
+   "buildings": 10293,
+   "buildingsBuilt": "2027-01-01"
   },
   "thomaston": {
    "town": "Thomaston",
-   "built": "2026-11-04",
+   "built": "2027-01-01",
    "parcels": 3337,
-   "points": 3337
+   "points": 3337,
+   "buildings": 7830,
+   "buildingsBuilt": "2027-01-01"
   },
   "thompson": {
    "town": "Thompson",
